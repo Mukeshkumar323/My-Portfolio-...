@@ -23,11 +23,15 @@ JavaScript
 Data analysis and visualization of YouTube data to identify trends, views, engagement, and channel performance.
 
 🔗 Project: View YouTube Analysis
+
+
 2. 👥 HR Dashboard Analysis
 
 An interactive HR dashboard analyzing employee data, workforce trends, performance, demographics, and other key HR metrics.
 
 🔗 Project: View HR Dashboard Analysis
+
+
 3. 💼 LinkedIn Dashboard Analysis
 
 A data analytics dashboard focused on LinkedIn job trends, job roles, locations, skills, and other employment insights.
