@@ -1,42 +1,44 @@
-# Sadiyam Padmanabhan Mukeshkumar — Data Analytics Portfolio
+Sadiyam Padmanabhan Mukesh Kumar — Portfolio
 
-Beautiful responsive portfolio website built with:
-- HTML5
-- CSS3
-- Vanilla JavaScript
+Welcome to my personal portfolio! 👋
 
-## Featured Projects
+I am Sadiyam Padmanabhan Mukesh Kumar, passionate about Data Analytics, Python, Excel, SQL, Power BI, and Data Visualization.
 
-### 1. HR Dashboard Analysis
-Interactive Power BI HR dashboard analyzing employee performance, salary, attrition, experience, training and workforce trends.
+This portfolio showcases my skills, projects, and experience in working with data and creating meaningful insights through analysis and visualization.
 
-🔗 [View HR Dashboard Project](https://www.linkedin.com/posts/sadiyam-padmanabhan-mukesh-kumar-708227323_powerbi-hranalytics-dataanalytics-activity-7497377302792773632-BGJU?utm_source=share&utm_medium=member_android&rcm=ACoAAFG5nTgBB9ZDzZzEAynJ40dKqDFJXqh31H4)
+🛠️ Skills & Tools
+Python
+SQL
+Microsoft Excel
+Power BI
+Data Analytics
+Data Cleaning
+Data Visualization
+HTML
+CSS
+JavaScript
+📊 Featured Projects
+1. 🎥 YouTube Analysis
 
-### 2. YouTube Analysis
-Power BI dashboard analyzing YouTube trending video performance, views, likes, comments, countries and categories.
+Data analysis and visualization of YouTube data to identify trends, views, engagement, and channel performance.
 
-🔗 [View YouTube Analysis Project](https://www.linkedin.com/posts/sadiyam-padmanabhan-mukesh-kumar-708227323_dataanalytics-powerbi-dashboard-activity-7499193343772524544-ry3b?utm_source=share&utm_medium=member_android&rcm=ACoAAFG5nTgBB9ZDzZzEAynJ40dKqDFJXqh31H4)
+🔗 Project: View YouTube Analysis
+2. 👥 HR Dashboard Analysis
 
-### 3. LinkedIn Dashboard Analysis
-Interactive dashboard analyzing LinkedIn job postings, cities, companies, roles, skills, salaries, experience levels and work types.
+An interactive HR dashboard analyzing employee data, workforce trends, performance, demographics, and other key HR metrics.
 
-🔗 [View LinkedIn Dashboard Project](https://lnkd.in/p/gtG_nJKV)
+🔗 Project: View HR Dashboard Analysis
+3. 💼 LinkedIn Dashboard Analysis
 
-## Included
-- Personalized hero section
-- About / education
-- Technical skills
-- 3 Power BI projects
-- Direct project links
-- Data Analytics internships
-- Achievements
-- NPTEL certifications
-- Contact section
-- Resume PDF
-- Mobile responsive navigation
+A data analytics dashboard focused on LinkedIn job trends, job roles, locations, skills, and other employment insights.
 
-## Run locally
-Open `index.html` in Chrome, Edge or Firefox.
+🔗 Project: View LinkedIn Dashboard Analysis
+🌐 Personal Portfolio
 
-## Publish
-This folder can be deployed to GitHub Pages, Netlify or Vercel.
+This repository contains the source code for my personal portfolio website.
+
+📬 Contact
+
+Thank you for visiting my portfolio!
+
+⭐ Feel free to explore my projects and connect with me.
